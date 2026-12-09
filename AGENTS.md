@@ -352,6 +352,11 @@ grants, hotkeys, known queries); `fredbench scan` shows what each source finds.
 - Clipboard: `NSPasteboard.accessBehavior` ("Paste from Other Apps"); paste/typing via
   CGEvent (`CGPreflightPostEventAccess`). Hotkeys: Carbon `RegisterEventHotKey`.
 - Liquid Glass / `NSGlassEffectView` cost (re-measure with `fredctl hotkeybench 30` when idle).
+- Security Code AutoFill: since macOS 26 a one-time code that Messages or Mail received in
+  the last three minutes is offered in any focused text input, `QueryField` included (a
+  menu next to the caret). `NSAutoFillRequiresTextContentTypeForOneTimeCodeOnMac` in
+  `Resources/Info.plist` limits it to fields whose `contentType` is `.oneTimeCode`; Fred
+  has none, so it never shows. Only a real code can test it.
 - Toolchain: the CLT workarounds (`scripts/swift.sh`, only when the CLT is active), new
   compiler diagnostics (`make lint`), the CI runner label (`xcode-27`: move to the next
   Xcode major's label when GitHub ships it) and the workflows' `DEVELOPER_DIR` (keep it on

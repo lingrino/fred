@@ -32,6 +32,8 @@
 	<false/>
 	<key>NSSupportsSuddenTermination</key>
 	<false/>
+	<key>NSAutoFillRequiresTextContentTypeForOneTimeCodeOnMac</key>
+	<true/>
 	<key>NSContactsUsageDescription</key>
 	<string>Fred searches your contacts alongside apps and bookmarks.</string>
 	<key>NSAppleEventsUsageDescription</key>
